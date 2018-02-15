@@ -3,10 +3,15 @@
 
 ## Configure the PHP script(s)
 ### Binance
+If you haven't already got an account with [Binance](https://www.binance.com/?ref=13660113), set one up now.
+
+You will need the Binance api installed and configured in order for the script to work. We found this one easy to install and use: https://github.com/jaggedsoft/php-binance-api.
+
 ### Bittrex
-### Scedule the script run
+### Schedule the script run
 
 ## Grafana
+Before you begin, ensure that you have a [Grafana](https://grafana.com/) instance up and running.
 
 ## Donate
 This content is provided free of charge so please don't get scammed into paying 3rd party fees. If you wish to donate to support the ongoing and development to date you may donate to either of the following addresses:
