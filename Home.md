@@ -9,6 +9,21 @@ You will need the Binance api installed and configured in order for the script t
 
 ### Bittrex
 ### Schedule the script run
+**Ubuntu**  
+Run
+`sudo crontab -e`
+
+Add the following to run the script every 10 mins:  
+`*/10 *  *  *  * /usr/bin/php /root/.scripts/guppyfolio.php`  
+`*/10  *  *  *  *  /usr/bin/php /root/.scripts/pt2msql.php`
+
+**CentOS**  
+Run
+`sudo nano /etc/crontab`
+
+Add the following to run the script every 10 mins:  
+` */10 *  *  *  * root /usr/bin/php /root/.scripts/guppyfolio.php`  
+ `*/10  *  *  *  * root /usr/bin/php /root/.scripts/pt2msql.php`  
 
 ## Grafana
 Before you begin, ensure that you have a [Grafana](https://grafana.com/) instance up and running.
