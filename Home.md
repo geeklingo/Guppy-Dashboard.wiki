@@ -2,6 +2,13 @@
 ## Setting up the database
 To make it simple, install mySQL and import the following SQL file: [GuppyDashboard.sql](https://github.com/geeklingo/Guppy-Dashboard/blob/master/GuppyDashboard.sql)
 ## Configure the PHP script(s)
+### Profit Trailer
+Download [pt2msql.php](https://github.com/geeklingo/Guppy-Dashboard/blob/master/pt2msql.php) and make the following changes: 
+ 
+mySQL database login details: `$con = mysqli_connect("**<DATABASE_IP>**", "**<DB USER>**", "**<PASSWORD>**", "PT_DATA");`  
+Binance API Key: `$BKEY = "**<ENTER-YOUR-BINANCE-API>**";`  
+Binance Secret Key: `$BSEC = "**<ENTER-YOUR-BINANCE-SECRET-CODE>**";`  
+
 ### Binance
 If you haven't already got an account with [Binance](https://www.binance.com/?ref=13660113), set one up now.
 
