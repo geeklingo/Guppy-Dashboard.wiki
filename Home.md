@@ -14,7 +14,7 @@ Run
 `sudo crontab -e`
 
 Add the following to run the script every 10 mins:  
-`*/10 *  *  *  * /usr/bin/php /PATH-TO-SCRIPT/.scripts/guppyfolio.php`  
+`*/10 *  *  *  * /usr/bin/php /PATH-TO-SCRIPT/.scripts/bin2msql.php`  
 `*/10  *  *  *  *  /usr/bin/php /PATH-TO-SCRIPT/.scripts/pt2msql.php`
 
 **CentOS**  
@@ -22,7 +22,7 @@ Run
 `sudo nano /etc/crontab`
 
 Add the following to run the script every 10 mins:  
-` */10 *  *  *  * USERNAME /usr/bin/php /PATH-TO-SCRIPT/.scripts/guppyfolio.php`  
+` */10 *  *  *  * USERNAME /usr/bin/php /PATH-TO-SCRIPT/.scripts/bin2msql.php`  
  `*/10  *  *  *  * USERNAME /usr/bin/php /PATH-TO-SCRIPT/.scripts/pt2msql.php`  
 
 ## Grafana
