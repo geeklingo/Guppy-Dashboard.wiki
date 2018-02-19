@@ -13,22 +13,12 @@ Modify to suit your timezone:
 `$tz = new DateTimeZone('Australia/Brisbane');`  
 `date_default_timezone_set('Australia/Brisbane');`
  
+The Profit Trailer team currently support the following exchanges:
+* [Binance](https://www.binance.com/?ref=13660113)
+* Bittrex
+* Poloniex
 
-### Binance
-If you haven't already got an account with [Binance](https://www.binance.com/?ref=13660113), set one up now.
-
-You will need the Binance api installed and configured in order for the script to work. We found this one easy to install and use: https://github.com/jaggedsoft/php-binance-api.
-
-Once you have confirmed that the Binance api is working, download and modify [bin2msql.php](https://github.com/geeklingo/Guppy-Dashboard/blob/master/bin2msql.php):  
-
-mySQL database login details: `$con = mysqli_connect("**<DATABASE_IP>**", "**<DB USER>**", "**<PASSWORD>**", "PT_DATA");`  
-
-Binance API Key: `$BKEY = "**<ENTER-YOUR-BINANCE-API>**";`  
-
-Binance Secret Key: `$BSEC = "**<ENTER-YOUR-BINANCE-SECRET-CODE>**";`  
-
-### Bittrex
-Coming soon....  
+The Guppy Dashboard utilizes the logfile from Profit Trailer so no api access is required.
 
 ### Schedule the script run
 **Ubuntu**  
